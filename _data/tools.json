@@ -6512,5 +6512,14 @@
     "pricing": "Free",
     "description": "Free dog care resource with breed profiles, training and feeding guides, and a dog food calculator for portioning meals by weight.",
     "featured": false
+  },
+  {
+    "name": "Free TI-84 Calculator",
+    "url": "https://freeti84calculator.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free browser-based TI-84 Plus CE graphing calculator emulator for algebra, calculus and statistics, with no download required.",
+    "tags": ["calculator", "education", "graphing-calculator", "students"],
+    "featured": false
   }
 ]
